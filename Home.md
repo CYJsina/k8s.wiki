@@ -1,5 +1,5 @@
 
-参考文档
+##参考文档
 https://kubernetes.io/zh/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
 
 https://blog.csdn.net/shenhonglei1234/article/details/111415835?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522163653366016780271530047%2522%252C%2522scm%2522%253A%252220140713.130102334.pc%255Fall.%2522%257D&request_id=163653366016780271530047&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-2-111415835.first_rank_v2_pc_rank_v29&utm_term=ubuntu+k8s+1.21%E9%9B%86%E7%BE%A4%E5%AE%89%E8%A3%85&spm=1018.2226.3001.4187
@@ -8,7 +8,7 @@ https://blog.csdn.net/shenhonglei1234/article/details/111415835?ops_request_misc
 
 https://blog.csdn.net/m0_57053326/article/details/120136621?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522163670436116780262575930%2522%252C%2522scm%2522%253A%252220140713.130102334.pc%255Fall.%2522%257D&request_id=163670436116780262575930&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-5-120136621.first_rank_v2_pc_rank_v29&utm_term=ubuntu20.4+k8s%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2%E6%AD%A5%E9%AA%A4&spm=1018.2226.3001.4187
 
-Ubuntu20版本的安装 k8s1.22.1
+###Ubuntu20版本的安装 k8s1.22.1
 1.准备环境
  3个master+3个slave
  Ubuntu20.04
@@ -113,11 +113,11 @@ cp kubernetes.conf /etc/sysctl.d/kubernetes.conf
 sysctl -p /etc/sysctl.d/kubernetes.conf  
 
 3.2 调整系统时区
-# 设置系统时区为 中国/上海
+设置系统时区为 中国/上海
 timedatectl set-timezone Asia/Shanghai
-# 将当前的UTC时间写入硬件时钟
+将当前的UTC时间写入硬件时钟
 timedatectl set-local-rtc 0
-# 重启依赖于系统时间的服务
+重启依赖于系统时间的服务
 systemctl restart rsyslog
 systemctl restart crond
 
