@@ -164,7 +164,7 @@ apt-get update
 apt-cache madison kubelet
 
 
-# 配置自启动
+配置自启动
 sudo systemctl enable kubelet && sudo systemctl start kubelet
 
 
