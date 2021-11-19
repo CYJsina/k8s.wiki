@@ -112,7 +112,7 @@ EOF
 cp kubernetes.conf /etc/sysctl.d/kubernetes.conf
 sysctl -p /etc/sysctl.d/kubernetes.conf  
 
-3.2调整系统时区
+3.2 调整系统时区
 # 设置系统时区为 中国/上海
 timedatectl set-timezone Asia/Shanghai
 # 将当前的UTC时间写入硬件时钟
@@ -121,7 +121,7 @@ timedatectl set-local-rtc 0
 systemctl restart rsyslog
 systemctl restart crond
 
-3.3
+3.3系统优化
 echo "* soft nofile 655360" >> /etc/security/limits.conf
 echo "* hard nofile 655360" >> /etc/security/limits.conf
 echo "* soft nproc 655360"  >> /etc/security/limits.conf
